@@ -1,0 +1,12 @@
+streamlit
+requests
+python-dotenv
+fastapi
+uvicorn
+python-multipart
+passlib
+python-jose
+sqlalchemy
+langchain
+langchain-community
+ollama
